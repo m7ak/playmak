@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/player.png" width="320" alt="PLAYMAK screenshot">
+  <img src="docs/player.png" width="380" alt="PLAYMAK screenshot">
 </p>
 
 ---

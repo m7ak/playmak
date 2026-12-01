@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/icon.png" width="96" alt="PLAYMAK icon">
+  <img src="docs/social-preview.png" alt="PLAYMAK - retro cassette-deck music player">
 </p>
-
-<h1 align="center">PLAYMAK</h1>
 
 <p align="center">
   <b>A tiny retro cassette-deck music player for Windows.</b><br>
@@ -11,10 +9,14 @@
 </p>
 
 <p align="center">
-  <img src="docs/player.png" width="380" alt="PLAYMAK screenshot">
+  <a href="../../releases/latest"><b>⬇ Download PLAYMAK.exe</b></a>
 </p>
 
 ---
+
+## Screenshot
+
+<p align="center"><img src="docs/player.png" width="380" alt="PLAYMAK player"></p>
 
 ## Features
 
